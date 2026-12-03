@@ -1,0 +1,26 @@
+Third-party notices
+===================
+
+TotK Save Manager is a Python application. It bundles no third-party Python
+libraries and no game data.
+
+Python
+------
+This tool runs on CPython (https://www.python.org/), distributed under the
+Python Software Foundation License Version 2. A portable runtime, when one is
+shipped in the python\ folder, is an unmodified copy of a CPython installation
+and keeps its own LICENSE.txt.
+
+Tcl/Tk
+------
+The graphical interface uses tkinter, which is part of CPython and links
+against Tcl/Tk (https://www.tcl.tk/), distributed under a BSD-style license.
+The portable runtime keeps the Tcl/Tk license files in its tcl\ folder.
+
+Icon
+----
+The window icon is drawn at runtime by totk_saves.py. It contains no external
+image or font asset.
+
+The Legend of Zelda: Tears of the Kingdom is a trademark of Nintendo. This
+tool ships no game code, game data or save data.

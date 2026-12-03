@@ -1,0 +1,17 @@
+# Local tool state (never commit)
+config.json
+data/
+crash.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Release archive (attached to GitHub Releases instead)
+dist/
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

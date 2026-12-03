@@ -27,7 +27,7 @@ That is it. The zip includes a portable Python runtime, so there is nothing else
 **SHA-256 of `TotK_SaveManager_1.0.0.zip`:**
 
 ```
-6e272572c7050c6a5530f06b9892c993475431b7ed29df7d130e3cfa83a8b2ee
+aaaa43edd4f01057a6d1344dbda392f36b8fc2d14f0f61510f2e23de01a0c5a5
 ```
 
 > Tip: you can check the file in PowerShell with
@@ -96,6 +96,15 @@ The game folder is the only place the tool writes saves. Deleting the tool's fol
 - Windows 10 or 11.
 - The TotK Recomp install (the folder that contains `totk.exe`).
 - A normal writable folder for the tool. The portable zip does not need Python installed.
+
+## Disclaimer and Windows SmartScreen
+
+- This tool is provided **as is**, without warranty of any kind. It is an unofficial fan-made utility; use it at your own risk and keep a manual backup of your saves.
+- The release zip embeds a portable Python runtime that is not signed with a paid Authenticode certificate, so Windows may show a SmartScreen warning. If it does, click **More info** and then **Run anyway**. You can verify the archive checksum with its SHA-256:
+
+```
+aaaa43edd4f01057a6d1344dbda392f36b8fc2d14f0f61510f2e23de01a0c5a5
+```
 
 ## Troubleshooting
 

@@ -137,6 +137,18 @@ six levels. The imported save keeps the account folder name the port already
 uses, so no account id has to be typed.
 
 
+Disclaimer and Windows SmartScreen
+---------------------------------
+- This tool is provided as-is, without warranty of any kind. It is an
+  unofficial fan-made utility; use it at your own risk and keep a manual
+  backup of your saves.
+
+- The release zip embeds a portable Python runtime that is not signed with a
+  paid Authenticode certificate, so Windows may show a SmartScreen warning
+  ("More info" -> "Run anyway"). You can verify the archive checksum with:
+
+      Get-FileHash .\TotK_SaveManager_1.0.0.zip -Algorithm SHA256
+
 Troubleshooting
 ---------------
 "Launch the game once..."
